@@ -9,6 +9,13 @@ conda create -n "organoid-env" python=3.11
 
 conda install --yes --file requirements.txt
 
+## Run 
+
+You can run the pipeline with
+
+python main.py /path/to/parameters.yml --input_folder /path/to/input_folder/ --key_file /path/to/key_file.csv --output_folder /path/to/output/
+
+
 ## Device setup
 
 A mask device geometry can be provided automatically using the SAM model or manually using Fiji. In case the automatic segmentation does not work, e.g. due to the specific microscope setup and/or staining protocol. To create a mask manually, use Fiji, create a blank tiff with the same pixel resolution and pixel/micron ratio (Analyze -> Set Scale) and then synchronise the windows (Analyze -> Tools -> Synchronise Windows) with the original image file. The device mask can then be manually annotated using the Brush and Bucket Fill tools to align the image data with the device geometry for comparative analysis.
