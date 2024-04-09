@@ -1,7 +1,7 @@
 # Workflows for vascularized organoid image analysis!
 
 
-## Installation
+### Installation
 
 Create a python environment. We recommend using conda, but others will work as well. For conda please create and environment with
 
@@ -9,12 +9,15 @@ conda create -n "organoid-env" python=3.11
 
 conda install --yes --file requirements.txt
 
-## Run 
+### Run 
 
 You can run the pipeline with
 
 python main.py /path/to/parameters.yml --input_folder /path/to/input_folder/ --key_file /path/to/key_file.csv --output_folder /path/to/output/
 
+How the data and key file needs to be organized will be discussed in the next section.
+
+## preparation 
 
 ## Device setup
 
