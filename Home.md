@@ -1,4 +1,4 @@
-# Workflows for vascularized organoid image analysis!
+# Workflows for vascularized organoid image analysis
 
 
 ## Installation
@@ -12,7 +12,7 @@ pip install -r requirements.txt
 (or conda install --yes --file requirements.txt)
 
 
-### Run 
+## Run 
 
 You can run the pipeline with
 
