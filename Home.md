@@ -1,7 +1,7 @@
 # Workflows for vascularized organoid image analysis!
 
 
-### Installation
+## Installation
 
 Create a python environment. We recommend using conda, but others will work as well. For conda please create and environment with
 
