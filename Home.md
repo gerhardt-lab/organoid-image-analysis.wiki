@@ -3,6 +3,8 @@
 
 ## Installation
 
+### Conda
+
 Create a python environment. We recommend using conda, but others will work as well. For conda please create and environment with
 
 conda create -n "organoid-env" python=3.11
@@ -11,6 +13,9 @@ pip install -r requirements.txt
 
 (or conda install --yes --file requirements.txt)
 
+### uv
+
+The project is setup for uv and you can simply run it.
 
 ## Run 
 
